@@ -22,7 +22,7 @@ description = {
       (Lua 5.1 / 5.2 / 5.3 / 5.4 / LuaJIT)
   ]],
   homepage = "https://github.com/Nuctori/lua_SQLBuilder",
-  license = "MIT",
+  license = "LicenseRef-MITNC-1.0",
 }
 
 dependencies = {

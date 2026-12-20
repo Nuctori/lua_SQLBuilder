@@ -166,4 +166,4 @@ LUA_SQLBUILDER_DB=sqlite busted --helper=spec/helpers/init.lua spec/integration
 
 ## 许可证
 
-MIT — 见 [LICENSE](LICENSE)。
+MITNC-1.0 — 见 [LICENSE](LICENSE)。
